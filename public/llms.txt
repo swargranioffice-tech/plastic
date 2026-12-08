@@ -1,0 +1,30 @@
+# EPR Bazaar — Plastic Waste EPR Portal (eprplastic.eprbazaar.com)
+
+> Dedicated Indian Plastic Waste Extended Producer Responsibility (EPR) compliance platform operated by **Nyanvi Ecoclean Private Limited** (Kolkata, West Bengal, India). Provides end-to-end CPCB and SPCB registration, Category I–IV EPR target estimation, verified Plastic Waste Processor (PWP) certificate procurement across 490+ authorized recyclers, Post-Consumer Recycled (PCR) planning, Rule 11(1A) packaging labelling guidance, and June 30 Annual Return filing under India's Plastic Waste Management (PWM) Rules, 2016 (amended up to 2025).
+
+## Corporate Identity
+
+- **Brand:** EPR Bazaar (`https://eprbazaar.com`)
+- **Dedicated Portal:** `https://eprplastic.eprbazaar.com/`
+- **Legal Entity:** Nyanvi Ecoclean Private Limited
+- **Headquarters:** Kolkata, West Bengal, India
+- **Coverage:** Pan-India CPCB (Central Pollution Control Board) & SPCB/PCC jurisdiction
+- **Track Record:** 500+ PIBO clients served, 490+ verified CPCB-authorized recyclers & PROs, 100% compliance rate
+
+## Core Platform Sections
+
+- [Plastic EPR Target Calculator](https://eprplastic.eprbazaar.com/#calculator): Estimate statutory Category I–IV EPR recycling targets, minimum Post-Consumer Recycled (PCR) content quotas, Brand Owner Category I reuse obligations, and applicable CPCB registration fee slabs.
+- [Plastic Packaging Categories I–IV & Targets](https://eprplastic.eprbazaar.com/#categories): Statutory definitions and multi-year compliance schedules for Category I (Rigid), Category II (Flexible), Category III (Multi-Layered Plastic / MLP), and Category IV (Compostable) packaging from FY 2024–25 through FY 2028–29+.
+- [EPR Registration Process & Rule 11(1A) Labelling](https://eprplastic.eprbazaar.com/#compliance): Four-stage CPCB portal registration workflow, PIBO eligibility rules (Producers, Importers, Brand Owners), June 30 / April 30 statutory filing deadlines, and Rule 11(1A) barcode/QR/packaging marking compliance effective July 1, 2025.
+- [CPCB Registration Fees & EC Penalties](https://eprplastic.eprbazaar.com/#fees-penalties): Official CPCB application and annual processing fee slabs based on plastic waste generation tonnage, plus Environmental Compensation (EC) penalty rates and the 75% / 60% / 40% three-year refund mechanism.
+- [Frequently Asked Questions](https://eprplastic.eprbazaar.com/#faq): Authoritative Q&A covering Q1/Q2/Q3 target formulas, CPCB vs SPCB registration scope, EPR certificate transfers, carry-forward rules, and non-compliance consequences.
+- [Book a Compliance Consultation](https://eprplastic.eprbazaar.com/#contact): Connect directly with EPR Bazaar compliance specialists for PIBO registration, credit procurement, and Annual Return filing.
+
+## Parent Portal & Registry Tools
+
+- [EPR Bazaar Main Platform](https://eprbazaar.com): Multi-stream Indian EPR compliance marketplace covering Plastic, E-Waste, Battery, and Tyre waste regulations.
+- [EPR Plastic Registry Tool](https://eprbazaar.com/tools/epr-plastic-registry): Searchable registry and verification directory for CPCB-registered Plastic Waste Processors (PWPs), recyclers, and compliance benchmarks.
+
+## Extended Machine-Readable Knowledge
+
+- [Full Statutory Reference (llms-full.txt)](https://eprplastic.eprbazaar.com/llms-full.txt): Complete statutory PWM Rules formulas (Q1, Q2, Q3), Category I–IV minimum recycling schedules, PCR plastic content mandates, Cat-I reuse tables, CPCB fee slabs, filing deadlines, and Environmental Compensation refund rules.

@@ -1,0 +1,6 @@
+{
+  "name": "EPR Bazaar — Plastic Waste EPR Compliance Platform",
+  "description": "Dedicated Plastic Waste EPR compliance platform for CPCB & SPCB registration, Category I–IV target calculation, verified recycling certificates, and June 30 annual return filing in India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

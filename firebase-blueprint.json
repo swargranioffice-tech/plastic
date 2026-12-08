@@ -1,0 +1,110 @@
+{
+  "entities": {
+    "AuthorizedStaff": {
+      "title": "AuthorizedStaff",
+      "description": "Authorized EPR Bazaar / Nyanvi Ecoclean staff permitted to access and issue Commercial Quotations.",
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "format": "email",
+          "maxLength": 128,
+          "description": "Lowercase Google email address of the authorized staff member."
+        },
+        "displayName": {
+          "type": "string",
+          "maxLength": 120,
+          "description": "Full name of the authorized consultant or signatory."
+        },
+        "designation": {
+          "type": "string",
+          "maxLength": 120,
+          "description": "Official designation of the staff member."
+        },
+        "addedByUid": {
+          "type": "string",
+          "maxLength": 128,
+          "description": "UID of the admin who authorized this staff member."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when authorization was granted."
+        }
+      },
+      "required": ["email", "displayName", "designation", "addedByUid", "createdAt"]
+    },
+    "SavedQuotation": {
+      "title": "SavedQuotation",
+      "description": "Saved Plastic Waste EPR Commercial Quotation record created by authorized EPR Bazaar staff.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "maxLength": 128,
+          "description": "Firebase Auth UID of the authorized staff member who created this quotation."
+        },
+        "ownerEmail": {
+          "type": "string",
+          "format": "email",
+          "maxLength": 128,
+          "description": "Email address of the creator."
+        },
+        "refNo": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Commercial Quotation Reference Number."
+        },
+        "clientCompanyName": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Client legal entity name."
+        },
+        "entityType": {
+          "type": "string",
+          "maxLength": 60,
+          "description": "PIBO / SIMP / PWP entity classification."
+        },
+        "grandTotal": {
+          "type": "number",
+          "description": "Total payable INR including applicable GST."
+        },
+        "payload": {
+          "type": "object",
+          "description": "Complete structured quotation fields map."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of initial creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of last modification."
+        }
+      },
+      "required": [
+        "ownerId",
+        "ownerEmail",
+        "refNo",
+        "clientCompanyName",
+        "entityType",
+        "grandTotal",
+        "payload",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/authorizedStaff/{staffEmail}": {
+      "schema": { "$ref": "#/entities/AuthorizedStaff" },
+      "description": "Allowlist of authorized EPR Bazaar staff emails managed exclusively by the bootstrapped admin."
+    },
+    "/quotations/{quotationId}": {
+      "schema": { "$ref": "#/entities/SavedQuotation" },
+      "description": "Saved commercial quotation drafts owned by authorized EPR Bazaar staff."
+    }
+  }
+}

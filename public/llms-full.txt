@@ -1,0 +1,156 @@
+# EPR Bazaar — Plastic Waste EPR Statutory Knowledge Base (llms-full.txt)
+
+> Canonical URL: `https://eprplastic.eprbazaar.com/`
+> Operator: **Nyanvi Ecoclean Private Limited**, Kolkata, West Bengal, India
+> Parent Domain: `https://eprbazaar.com` | Registry Tool: `https://eprbazaar.com/tools/epr-plastic-registry`
+> Regulatory Authority: Ministry of Environment, Forest and Climate Change (MoEFCC), Central Pollution Control Board (CPCB), and State Pollution Control Boards (SPCBs / PCCs)
+> Governing Legislation: Plastic Waste Management (PWM) Rules, 2016, including the Plastic Waste Management (Amendment) Rules, 2022 (EPR Guidelines — Schedule II), 2023, 2024, and 2025 amendments.
+
+---
+
+## 1. Obligated Entities (PIBOs) & Portal Jurisdiction
+
+Extended Producer Responsibility (EPR) for plastic packaging applies to:
+
+1. **Producer (P):** Entities engaged in manufacture or import of carry bags, multi-layered packaging, or plastic sheets/packaging material, including intermediate raw-material packaging converters supplying to Brand Owners.
+2. **Importer (I):** Entities importing plastic packaging, products with plastic packaging, carry bags, multi-layered packaging, or plastic sheets/like materials into India.
+3. **Brand Owner (BO):** Entities selling commodities under a registered brand label or trademark (micro and small enterprises as defined under the MSMED Act are exempt from Brand Owner EPR obligation unless also acting as Producer/Importer, though registration norms per amended rules apply to specific thresholds).
+4. **Plastic Waste Processor (PWP):** Recyclers, co-processors, waste-to-energy, waste-to-oil, and industrial composting units generating verifiable EPR certificates on the centralized CPCB EPR portal.
+
+**Registration Jurisdiction:**
+- **SPCB / PCC:** PIBOs operating in **1 or 2 States/Union Territories** register through the centralized CPCB portal with approval routed to the respective SPCB/PCC.
+- **CPCB:** PIBOs operating in **more than 2 States/Union Territories** register directly with the Central Pollution Control Board (CPCB) on the centralized portal (`eprplastic.cpcb.gov.in`).
+
+---
+
+## 2. Statutory EPR Target Calculation Formulas (Q1, Q2, Q3)
+
+Under Schedule II of the PWM (Amendment) Rules, category-wise Eligible Quantity of Plastic Packaging (**Q**, in Metric Tonnes) is computed separately for Categories I, II, III, and IV:
+
+### 2.1 Producer (P)
+`Eligible Quantity (Q) = Q1 + Q2 - Q3`
+- **Q1:** Average weight of plastic packaging material (category-wise) sold in the **last two financial years (A)** — i.e., `(Year T-2 + Year T-1) / 2`.
+- **Q2:** Average quantity of **pre-consumer plastic packaging waste** generated in the last two financial years (B).
+- **Q3:** Annual quantity of plastic packaging supplied to **registered Brand Owners** (who have their own CPCB/SPCB EPR registration and assume the EPR obligation for that packaging) in the previous financial year (C).
+
+### 2.2 Importer (I)
+`Eligible Quantity (Q) = Q1 + Q2 - Q3`
+- **Q1:** Average weight of all plastic packaging material and/or plastic packaging of imported products (category-wise) imported and sold in the **last two financial years (A)**.
+- **Q2:** Average quantity of **pre-consumer plastic packaging waste** generated in the last two financial years (B).
+- **Q3:** Annual quantity of imported plastic packaging supplied to **registered Brand Owners** in the previous financial year (C).
+
+### 2.3 Brand Owner (BO)
+`Eligible Quantity (Q) = Q1 + Q2`
+- **Q1:** Average weight of virgin plastic packaging material (category-wise) purchased and introduced in the market in the **last two financial years (A)**.
+- **Q2:** Average quantity of **pre-consumer plastic packaging waste** generated in the last two financial years (B).
+- *(Note: For newly established PIBOs with < 2 years of operating history, targets are calculated based on the current/first year of market placement as per CPCB portal rules.)*
+
+### 2.4 Overall EPR Target Progression
+- FY 2021–22: 25% of Q
+- FY 2022–23: 70% of Q
+- FY 2023–24 onwards (**FY 2024–25, FY 2025–26, FY 2026–27, FY 2027–28+**): **100% of Q**
+
+---
+
+## 3. Plastic Packaging Categories (Categories I–IV)
+
+- **Category I (Rigid Plastic Packaging):** Bottles, jars, containers, tubs, drums, jerry cans, caps, and rigid thermoformed packaging (PET, HDPE, PP, PS, etc.).
+- **Category II (Flexible Plastic Packaging):** Single-layer or multi-layer (more than one layer of different types of *plastic* only) flexible pouches, carry bags, shrink films, stretch wraps, sachets, and plastic sheets.
+- **Category III (Multi-Layered Plastic Packaging / MLP):** Packaging having at least one layer of plastic and at least one layer of non-plastic material (such as aluminum foil, paperboard, or metallized laminate).
+- **Category IV (Compostable Plastic Packaging):** Plastic sheets or like used for packaging and carry bags made of CPCB-certified compostable plastics conforming to IS/ISO 17088.
+
+---
+
+## 4. Minimum Level of Recycling of Plastic Packaging Waste (% of EPR Target)
+
+*(Excluding End-of-Life disposal; remainder up to 100% of EPR target may be met via End-of-Life processing such as co-processing in cement kilns, road construction, waste-to-energy, or waste-to-oil where permitted.)*
+
+| Plastic Packaging Category | FY 2024–25 | FY 2025–26 | FY 2026–27 | FY 2027–28 & Onwards |
+| :--- | :---: | :---: | :---: | :---: |
+| **Category I (Rigid)** | 50% | 60% | 70% | 80% |
+| **Category II (Flexible)** | 30% | 40% | 50% | 60% |
+| **Category III (Multi-Layered / MLP)** | 30% | 40% | 50% | 60% |
+| **Category IV (Compostable)** | 50% | 60% | 70% | 80% |
+
+---
+
+## 5. Mandatory Use of Recycled Plastic Content (PCR Mandate)
+
+Minimum percentage of Post-Consumer Recycled (PCR) plastic content mandatory in plastic packaging (as a percentage of total plastic manufactured/imported/used in that category):
+
+| Plastic Packaging Category | FY 2025–26 | FY 2026–27 | FY 2027–28 | FY 2028–29 & Onwards |
+| :--- | :---: | :---: | :---: | :---: |
+| **Category I (Rigid)** | 30% | 40% | 50% | 60% |
+| **Category II (Flexible)** | 10% | 10% | 20% | 20% |
+| **Category III (Multi-Layered / MLP)** | 5% | 5% | 10% | 10% |
+| **Category IV (Compostable)** | Not Applicable | Not Applicable | Not Applicable | Not Applicable |
+
+*(Where food-grade/pharmaceutical statutory constraints restrict recycled plastic use, FSSAI/statutory exemptions and CPCB compliance guidelines apply as notified.)*
+
+---
+
+## 6. Mandatory Reuse Targets for Brand Owners (Category I Rigid Packaging)
+
+Applicable to Brand Owners placing Category I rigid plastic packaging into the market, based on container volume/weight:
+
+| Category I Rigid Container Size | FY 2025–26 | FY 2026–27 | FY 2027–28 | FY 2028–29 & Onwards |
+| :--- | :---: | :---: | :---: | :---: |
+| **>= 0.9 L and < 4.9 L** (or >= 0.9 kg and < 4.9 kg) | 10% | 15% | 20% | 25% |
+| **>= 4.9 L** (or >= 4.9 kg) | 70% | 75% | 80% | 85% |
+
+*(Reuse quantity is deducted from total virgin rigid plastic packaging placed on the market when computing recycling obligations.)*
+
+---
+
+## 7. CPCB Registration & Annual Processing Fee Slabs (PIBOs)
+
+Standard CPCB centralized portal application fee schedule based on annual plastic waste generation / packaging quantity (Metric Tonnes per Annum — TPA):
+
+| Annual Plastic Packaging Quantity (TPA) | One-Time Registration Fee (INR) | Annual Processing Fee |
+| :--- | :---: | :--- |
+| **< 1,000 TPA** | ₹ 10,000 | 25% of Registration Fee (₹ 2,500) |
+| **1,000 to 10,000 TPA** | ₹ 20,000 | 25% of Registration Fee (₹ 5,000) |
+| **> 10,000 TPA** | ₹ 50,000 | 25% of Registration Fee (₹ 12,500) |
+
+*(Note: Fee slabs are governed by CPCB SOPs; SPCB-level applicants follow the respective State Board's notified fee schedule aligned with the CPCB portal.)*
+
+---
+
+## 8. Key Statutory Deadlines & Rule 11(1A) Labelling Mandate
+
+- **April 30 (Annual Deadline for PWPs):** Plastic Waste Processors (recyclers, co-processors, WTE/WTO units) must file their Annual Return for the preceding Financial Year by **April 30**.
+- **June 30 (Annual Deadline for PIBOs):** Producers, Importers, and Brand Owners must procure/settle EPR certificates and submit their Annual Return on the CPCB EPR portal by **June 30** following the close of the Financial Year (March 31).
+- **Rule 11(1A) Mandatory Marking & Traceability (Effective July 1, 2025):** Under the Plastic Waste Management (Amendment) Rules, 2025, PIBOs must print or provide mandatory EPR registration information on rigid plastic packaging, multi-layered packaging, and plastic carry bags/sheets via **Barcode**, **QR Code**, **Product Information Brochure**, or **Unique Number** issued under CPCB guidelines, linking directly to the entity's EPR Registration Number, thickness (where applicable), and recyclability/category details.
+
+---
+
+## 9. Environmental Compensation (EC) Penalties & Refund Rules
+
+Under the Polluter Pays Principle (CPCB Guidelines on Environmental Compensation for Plastic Waste Management):
+
+### 9.1 Penalty Triggers
+1. **Unfulfilled EPR Targets (Shortfall):** EC levied per Metric Tonne of unfulfilled EPR obligation:
+   - First-time default: **₹ 5,000 / MT** (approx. benchmark slab for initial shortfall under CPCB EC framework)
+   - Second-time default: **₹ 10,000 / MT**
+   - Third-time and subsequent defaults: **₹ 20,000 / MT**
+2. **Operating Without EPR Registration / Late Filing / False Reporting:** Graduated fixed EC penalties plus suspension/cancellation of Consent to Operate (CTO), Import-Export Code (IEC) holds, or portal blacklisting.
+
+### 9.2 Carry-Forward & EC Refund Schedule
+Payment of Environmental Compensation does **not** absolve the PIBO of its unfulfilled EPR obligation. The shortfall is carried forward to the next year. If the PIBO fulfills the carried-forward EPR target within 3 years, the collected EC is refunded as follows:
+
+| Fulfillment Timeline After Default Year | EC Refund Percentage |
+| :--- | :---: |
+| **Within 1 Year** | **75% refunded** |
+| **Within 2 Years** | **60% refunded** |
+| **Within 3 Years** | **40% refunded** |
+| **After 3 Years** | **0% (Forfeited to CPCB)** |
+
+---
+
+## 10. Contact & Compliance Execution
+
+- **Platform:** `https://eprplastic.eprbazaar.com/`
+- **Parent Marketplace:** `https://eprbazaar.com`
+- **Plastic Registry Tool:** `https://eprbazaar.com/tools/epr-plastic-registry`
+- **Operated By:** Nyanvi Ecoclean Private Limited, Kolkata, West Bengal, India
+- **Services:** CPCB/SPCB PIBO Registration, Category I–IV Target Audits, Verified PWP EPR Certificate Procurement (490+ verified recyclers), PCR Planning, Rule 11(1A) Labelling Advisory, and June 30 Annual Return Filing.

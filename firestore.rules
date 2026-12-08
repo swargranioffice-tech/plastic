@@ -1,0 +1,178 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn()
+        && request.auth.token.email is string
+        && request.auth.token.email_verified == true;
+    }
+
+    function isPrimaryAdmin() {
+      return isVerifiedUser()
+        && request.auth.token.email.lower() == 'nyanviecoclean@gmail.com';
+    }
+
+    function isAuthorizedStaff() {
+      return isPrimaryAdmin()
+        || (isVerifiedUser()
+          && exists(/databases/$(database)/documents/authorizedStaff/$(request.auth.token.email.lower())));
+    }
+
+    function isValidId(id) {
+      return id is string
+        && id.size() >= 1
+        && id.size() <= 128
+        && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidEmailDocId(emailId) {
+      return emailId is string
+        && emailId.size() >= 5
+        && emailId.size() <= 128
+        && emailId.matches('^[a-z0-9._%+\\-]+@[a-z0-9.\\-]+\\.[a-z]{2,}$');
+    }
+
+    function isValidAuthorizedStaff(data, staffEmail) {
+      return data.keys().hasAll(['email', 'displayName', 'designation', 'addedByUid', 'createdAt'])
+        && data.keys().hasOnly(['email', 'displayName', 'designation', 'addedByUid', 'createdAt'])
+        && data.email is string
+        && data.email.size() >= 5
+        && data.email.size() <= 128
+        && data.email == staffEmail
+        && data.displayName is string
+        && data.displayName.size() >= 1
+        && data.displayName.size() <= 120
+        && data.designation is string
+        && data.designation.size() >= 1
+        && data.designation.size() <= 120
+        && data.addedByUid is string
+        && data.addedByUid.size() >= 1
+        && data.addedByUid.size() <= 128
+        && data.addedByUid == request.auth.uid
+        && data.createdAt is timestamp;
+    }
+
+    function isValidQuotation(data) {
+      return data.keys().hasAll([
+          'ownerId',
+          'ownerEmail',
+          'refNo',
+          'clientCompanyName',
+          'entityType',
+          'grandTotal',
+          'payload',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'ownerId',
+          'ownerEmail',
+          'refNo',
+          'clientCompanyName',
+          'entityType',
+          'grandTotal',
+          'payload',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.ownerId is string
+        && data.ownerId.size() >= 1
+        && data.ownerId.size() <= 128
+        && data.ownerEmail is string
+        && data.ownerEmail.size() >= 5
+        && data.ownerEmail.size() <= 128
+        && data.refNo is string
+        && data.refNo.size() >= 1
+        && data.refNo.size() <= 80
+        && data.clientCompanyName is string
+        && data.clientCompanyName.size() >= 1
+        && data.clientCompanyName.size() <= 200
+        && data.entityType is string
+        && data.entityType.size() >= 1
+        && data.entityType.size() <= 60
+        && data.grandTotal is number
+        && data.grandTotal >= 0
+        && data.payload is map
+        && data.payload.keys().size() <= 40
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // Authorized EPR Bazaar staff allowlist (managed exclusively by primary admin)
+    match /authorizedStaff/{staffEmail} {
+      allow get: if isVerifiedUser()
+        && isValidEmailDocId(staffEmail)
+        && (isPrimaryAdmin() || request.auth.token.email.lower() == staffEmail);
+
+      allow list: if isPrimaryAdmin();
+
+      allow create: if isPrimaryAdmin()
+        && isValidEmailDocId(staffEmail)
+        && isValidAuthorizedStaff(incoming(), staffEmail)
+        && incoming().createdAt == request.time;
+
+      allow update: if false;
+
+      allow delete: if isPrimaryAdmin()
+        && isValidEmailDocId(staffEmail);
+    }
+
+    // Saved Commercial Quotations (strictly restricted to authorized EPR Bazaar staff)
+    match /quotations/{quotationId} {
+      allow get: if isVerifiedUser()
+        && isValidId(quotationId)
+        && (isPrimaryAdmin() || (existing().ownerId == request.auth.uid && isAuthorizedStaff()));
+
+      allow list: if isVerifiedUser()
+        && (isPrimaryAdmin() || existing().ownerId == request.auth.uid);
+
+      allow create: if isVerifiedUser()
+        && isValidId(quotationId)
+        && isValidQuotation(incoming())
+        && incoming().ownerId == request.auth.uid
+        && incoming().ownerEmail == request.auth.token.email.lower()
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && isAuthorizedStaff();
+
+      allow update: if isVerifiedUser()
+        && isValidId(quotationId)
+        && isValidQuotation(incoming())
+        && incoming().ownerId == existing().ownerId
+        && incoming().ownerEmail == existing().ownerEmail
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'refNo',
+          'clientCompanyName',
+          'entityType',
+          'grandTotal',
+          'payload',
+          'updatedAt'
+        ])
+        && (isPrimaryAdmin() || (existing().ownerId == request.auth.uid && isAuthorizedStaff()));
+
+      allow delete: if isVerifiedUser()
+        && isValidId(quotationId)
+        && (isPrimaryAdmin() || (existing().ownerId == request.auth.uid && isAuthorizedStaff()));
+    }
+  }
+}

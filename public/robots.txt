@@ -1,0 +1,43 @@
+# robots.txt for https://eprplastic.eprbazaar.com/
+# Dedicated Plastic Waste EPR Compliance Platform by EPR Bazaar (Nyanvi Ecoclean Private Limited)
+
+# Traditional Search Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# AI Search & Retrieval Bots
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Default Policy
+User-agent: *
+Allow: /
+
+# Sitemaps & LLM Knowledge Directories
+Sitemap: https://eprplastic.eprbazaar.com/sitemap.xml
+# LLM Directory: https://eprplastic.eprbazaar.com/llms.txt
+# LLM Full Knowledge Base: https://eprplastic.eprbazaar.com/llms-full.txt
